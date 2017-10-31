@@ -42,7 +42,7 @@ Hacks
 
 Please find links here to hacks that you can do to learn more about Xamarin and Azure for mobile apps
 
-Easy Tables Hack
+[Easy Tables Hack](https://dwhathaway.github.io/app-office-locator/hacks/easy-table-hack.html)
 
 License
 

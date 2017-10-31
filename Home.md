@@ -1,5 +1,7 @@
 Welcome to the Microsoft-Starter-App wiki!
+
 from: [https://dwhathaway.github.io/app-office-locator/](https://dwhathaway.github.io/app-office-locator/)
+
 Office Locator - Connect your customers with your services
 
 Office Locator is a cross-platform Xamarin.Forms pre-built application & template enabling you to easily connect with your customers and manage your shops. All powered by Xamarin, Xamarin.Forms, and a powerful Azure Mobile Apps backend with 100% shared C# code across iOS, and Android. This app is based on @JamesMontemagno’s My Shoppe app.

@@ -1,12 +1,12 @@
-Welcome to the Microsoft-Starter-App wiki!
+# Welcome to the Microsoft-Starter-App wiki!
 
 from: [https://dwhathaway.github.io/app-office-locator/](https://dwhathaway.github.io/app-office-locator/)
 
-Office Locator - Connect your customers with your services
+## Office Locator - Connect your customers with your services
 
 Office Locator is a cross-platform Xamarin.Forms pre-built application & template enabling you to easily connect with your customers and manage your shops. All powered by Xamarin, Xamarin.Forms, and a powerful Azure Mobile Apps backend with 100% shared C# code across iOS, and Android. This app is based on @JamesMontemagno’s My Shoppe app.
 
-Features
+### Features
 
 The Office Locator application enables you as a service provider to easily connect with your consumer base. This application enables you to create a browesable list of locations so your consumers can find the closest location to them, call the shop, see hours, and even navigate to the shop with a single click.
 •Browse Stores / Locations (with online/offline sync)
@@ -15,7 +15,7 @@ The Office Locator application enables you as a service provider to easily conne
 •Call Location with 1 click
 •Leave feedback for visit
 
-Built with Xamarin & Amazing Plugins
+### Built with Xamarin & Amazing Plugins
 
 Built in C# and powered by (Xamarin) from inside of Visual Studio and Xamarin Studio. In addition there was a plethora of amazing NuGet packages and Plugins for Xamarin that helped in the creation of this application. Please refer to to each NuGet packages license for the latest.
 * [Azure Mobile Services SQLiteStore](https://www.nuget.org/packages/WindowsAzure.MobileServices.SQLiteStore/2.0.0-beta)
@@ -38,13 +38,13 @@ Built in C# and powered by (Xamarin) from inside of Visual Studio and Xamarin St
 * Xamarin.Forms.Maps
 * Visual Studio Mobile Center
 
-Hacks
+### Hacks
 
 Please find links here to hacks that you can do to learn more about Xamarin and Azure for mobile apps
 
 [Easy Tables Hack](https://dwhathaway.github.io/app-office-locator/hacks/easy-table-hack.html)
 
-License
+### License
 
 The MIT License (MIT) Copyright (c) 2017 David Hathaway
 

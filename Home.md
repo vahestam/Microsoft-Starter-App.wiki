@@ -16,25 +16,25 @@ The Office Locator application enables you as a service provider to easily conne
 Built with Xamarin & Amazing Plugins
 
 Built in C# and powered by (Xamarin) from inside of Visual Studio and Xamarin Studio. In addition there was a plethora of amazing NuGet packages and Plugins for Xamarin that helped in the creation of this application. Please refer to to each NuGet packages license for the latest.
-•[Azure Mobile Services SQLiteStore](https://www.nuget.org/packages/WindowsAzure.MobileServices.SQLiteStore/2.0.0-beta)
-•[Connectivity Plugin for Xamarin & Windows](https://www.nuget.org/packages/Xam.Plugin.Connectivity/)
-•External Maps Plugin for Xamarin & Windows
-•Image Circle Control Plugin for Xamarin.Forms
-•Json.NET
-•Messaging Plugin for Xamarin and Windows
-•Microosft HTTP Client Libraries
-•Portable Class Library for SQLite
-•Settings Plugin for Xamarin and Windows
-•Windows Azure Mobile Services
-•Windows Phone Theme Manager
-•Windows Phone Toolkit
-•Xamarin Google Play Services
-•Xamarin Support Library v4
-•Xamarin Support Library v7 AppCompat
-•Xamarin Support Libarry v7 MediaRouter
-•Xamarin.Forms
-•Xamarin.Forms.Maps
-•Visual Studio Mobile Center
+* [Azure Mobile Services SQLiteStore](https://www.nuget.org/packages/WindowsAzure.MobileServices.SQLiteStore/2.0.0-beta)
+* [Connectivity Plugin for Xamarin & Windows](https://www.nuget.org/packages/Xam.Plugin.Connectivity/)
+* External Maps Plugin for Xamarin & Windows
+* Image Circle Control Plugin for Xamarin.Forms
+* Json.NET
+* Messaging Plugin for Xamarin and Windows
+* Microosft HTTP Client Libraries
+* Portable Class Library for SQLite
+* Settings Plugin for Xamarin and Windows
+* Windows Azure Mobile Services
+* Windows Phone Theme Manager
+* Windows Phone Toolkit
+* Xamarin Google Play Services
+* Xamarin Support Library v4
+* Xamarin Support Library v7 AppCompat
+* Xamarin Support Libarry v7 MediaRouter
+* Xamarin.Forms
+* Xamarin.Forms.Maps
+* Visual Studio Mobile Center
 
 Hacks
 
